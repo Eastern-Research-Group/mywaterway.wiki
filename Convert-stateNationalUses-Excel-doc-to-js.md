@@ -12,11 +12,11 @@
 * Put 1 in for the "Skip # of Lines" option
 * Expand "Generate JSON Via Template"
 * Enter the following into "Top"
-> export const stateNationalUses = [{br}
+> [{br}
 * Copy and paste the following into "Repeating Section for each line of CSV"
 > {lb} region: {(f1)==""? "null" : f1}, state: {(f2)==""? "null" : "'" + f2 + "'"}, name: {(f3)==""? "null" : "'" + f3 + "'"}, category: {(f4)==""? "null" : "'" + f4 + "'"}, surveyuseCode: {(f5)==""? "''" : "'" + f5 + "'"}, {rb}
 * Enter the following into "Bottom"
-> ,{br}];{br}
+> {br}]
 * Click the "Convert CSV to JSON via Template" button
 ### Update stateNationalUses.js
 * Copy and paste the contents of "Result Data" into stateNationalUses.js
