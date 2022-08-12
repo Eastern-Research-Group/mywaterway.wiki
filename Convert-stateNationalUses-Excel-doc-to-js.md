@@ -7,14 +7,14 @@
 ### Convert the csv
 * Go to [convertcsv.com](http://www.convertcsv.com/csv-to-json.htm)
 * Copy/paste the contents of the csv file.
+* Expand "Step 2: Choose input options"
 * Uncheck the "First row is column names" option
-* Expand "Modify Input Options"
 * Put 1 in for the "Skip # of Lines" option
-* Expand "Generate JSON Via Template"
+* Expand "Step 4: Create Custom Output via Template"
 * Enter the following into "Top"
 > [{br}
 * Copy and paste the following into "Repeating Section for each line of CSV"
-> {lb} region: {(f1)==""? "null" : f1}, state: {(f2)==""? "null" : "'" + f2 + "'"}, name: {(f3)==""? "null" : "'" + f3 + "'"}, category: {(f4)==""? "null" : "'" + f4 + "'"}, surveyuseCode: {(f5)==""? "''" : "'" + f5 + "'"}, {rb}
+> {lb} "region": {(f1)==""? "null" : f1}, "state": {(f2)==""? "null" : "'" + f2 + "'"}, "orgType": {(f3)==""? "null" : "'" + f3 + "'"}, "orgId": {(f4)==""? "null" : "'" + f4 + "'"}, "name": {(f5)==""? "null" : "'" + f5 + "'"}, "category": {(f6)==""? "null" : "'" + f6 + "'"}, "surveyuseCode": {(f7)==""? "''" : "'" + f7 + "'"}, {rb}
 * Enter the following into "Bottom"
 > {br}]
 * Click the "Convert CSV to JSON via Template" button
